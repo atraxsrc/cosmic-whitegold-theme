@@ -2,7 +2,7 @@
 
 > Parchment and dark gold, the light sibling of DarkGold.
 
-Pop!_OS 24.04 on the COSMIC desktop, one palette carried through the whole
+Pop!_OS 26.04 on the COSMIC desktop, one palette carried through the whole
 machine: desktop, terminal, shell, editor, browser. This note is the rice
 describing itself, written in Markdown and rendered by **Postilla**.
 
